@@ -538,7 +538,7 @@ enum Strings {
         "common.ok": "Oké",
         "common.cancel": "Annuleer",
         "common.delete": "Verwijder",
-        "common.close": "Sluit"
+        "common.close": "Sluit",
     
         "points.title": "Routepunten",
         "points.open": "Routepunten",
@@ -818,7 +818,7 @@ enum Strings {
         "common.ok": "OK",
         "common.cancel": "Cancel",
         "common.delete": "Delete",
-        "common.close": "Close"
+        "common.close": "Close",
     
         "points.title": "Route points",
         "points.open": "Route points",
